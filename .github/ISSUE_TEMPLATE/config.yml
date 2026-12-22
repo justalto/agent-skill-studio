@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Agent Skills Specification
+    url: https://agentskills.io/specification
+    about: Upstream open specification for SKILL.md packages.
+  - name: GitHub Discussions
+    url: https://github.com/justalto/agent-skill-studio/discussions
+    about: Ask questions, share custom templates, or discuss ideas.
